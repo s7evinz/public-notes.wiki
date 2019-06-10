@@ -2,7 +2,7 @@ Welcome to my public notes. I'm tired of looking for a free, open, and cross-pla
 
 It's a bonus if someone finds these notes helpful. Feedbacks are also welcome.
 
-## Searchin
+## Searching
 Use Chrome bookmarks and Vimium to search.
 
 ## Guidelines on how I take notes here
